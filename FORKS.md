@@ -47,7 +47,7 @@ only when a hook slot, the `registry`, or a home-component key can't do the job:
 code you now maintain by hand. See
 [Fork a built-in route](https://docs.salla.dev/twilight/react/recipes/fork-a-built-in-route).
 
-## Theme additions (Taqnia)
+## Theme additions (Voltaro)
 
 Not engine forks: new files this theme adds on top of Raed React.
 

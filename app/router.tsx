@@ -82,7 +82,7 @@ registerHomeComponents({
   'slider-products-with-header': SliderProductsWithHeader,
   'enhanced-square-banners': EnhancedSquareBanners,
   blog: Blog,
-  // The Taqnia theme's own block (twilight.json `home.tech-hero`).
+  // The Voltaro theme's own block (twilight.json `home.tech-hero`).
   'tech-hero': TechHero,
 });
 
