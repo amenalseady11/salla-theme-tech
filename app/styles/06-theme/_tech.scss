@@ -1,0 +1,90 @@
+/*
+ * Taqnia (تقنية) — what this theme changes on top of Raed's styles.
+ * Imported last from app/styles/app.scss, so equal selectors here win.
+ * Colours come from the tokens in 01-settings/global.scss (they follow the
+ * merchant's colour scheme and dark mode); the store colour is `primary`.
+ */
+
+:root {
+  --theme-accent: #2563eb;
+}
+
+/* The theme's button: home blocks of this theme use it for their call to action. */
+.theme-btn {
+  @apply inline-flex items-center justify-center gap-2 bg-primary px-7 py-3 text-sm font-bold text-primary-reverse transition-opacity hover:opacity-90;
+  border-radius: var(--s-radius);
+}
+
+/* Dense and practical: tighter cards, a coloured bar beside section titles. */
+.s-block__title h2 {
+  @apply relative text-xl font-extrabold;
+  padding-inline-start: 14px;
+
+  &::before {
+    content: '';
+    @apply absolute top-1 bottom-1 w-1 rounded-full;
+    inset-inline-start: 0;
+    background: var(--theme-accent);
+  }
+}
+
+.s-product-card-entry {
+  @apply border shadow-none transition-shadow;
+  border-color: rgb(var(--theme-line));
+
+  &:hover {
+    box-shadow: 0 12px 30px -18px rgb(15 23 42 / 0.35);
+  }
+}
+
+/* The device spotlight (home.tech-hero). */
+.tech-hero {
+  @apply grid items-center gap-8 overflow-hidden rounded-large p-6 lg:grid-cols-2 lg:p-12;
+  background:
+    radial-gradient(70% 90% at 10% 10%, rgb(37 99 235 / 0.16), transparent 70%),
+    rgb(var(--theme-surface));
+  border: 1px solid rgb(var(--theme-line));
+}
+
+.tech-hero__top {
+  @apply mb-3 flex flex-wrap items-center gap-3;
+}
+
+.tech-hero__eyebrow {
+  @apply text-sm font-bold;
+  color: var(--theme-accent);
+}
+
+.tech-hero__badge {
+  @apply rounded-full bg-red-600 px-3 py-1 text-xs font-bold text-white;
+}
+
+.tech-hero__title {
+  @apply mb-3 text-3xl font-extrabold leading-tight text-main lg:text-4xl;
+}
+
+.tech-hero__desc {
+  @apply mb-6 text-base leading-7 text-muted;
+}
+
+.tech-hero__specs {
+  @apply mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3;
+}
+
+.tech-hero__spec {
+  @apply flex flex-col rounded border px-4 py-3;
+  border-color: rgb(var(--theme-line));
+  background: rgb(var(--theme-surface-alt));
+
+  strong {
+    @apply text-base font-extrabold text-main;
+  }
+
+  span {
+    @apply text-xs text-muted;
+  }
+}
+
+.tech-hero__media img {
+  @apply mx-auto max-h-[420px] w-full rounded object-contain;
+}
