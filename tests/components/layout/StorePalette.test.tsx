@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { StorePalette } from '../../../app/components/layout/StorePalette';
+import { PALETTE_DEFAULTS } from '../../../app/lib/storePalette';
 
 const theme = { settings: {} as Record<string, unknown> };
 
@@ -16,7 +17,7 @@ describe('StorePalette', () => {
   it('writes nothing for a store without a colour scheme, or one at the theme colours', () => {
     const { container, rerender } = render(<StorePalette />);
     expect(container.innerHTML).toBe('');
-    theme.settings = { color_scheme: { primary: '#6d8f50', background: '#ffffff', text: '#231f1e' } };
+    theme.settings = { color_scheme: { primary: '#6d8f50', ...PALETTE_DEFAULTS } };
     rerender(<StorePalette />);
     expect(container.innerHTML).toBe('');
   });
