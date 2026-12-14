@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# تقنية | Taqnia
+# فولتارو | Voltaro
 
 ثيم عملي سريع لمتاجر الإلكترونيات والجوالات على منصة سلة.
 
@@ -79,7 +79,7 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 ---
 
-# Taqnia (تقنية)
+# Voltaro (فولتارو)
 
 A fast, practical Salla theme for electronics and phone stores.
 

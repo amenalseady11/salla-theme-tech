@@ -4,7 +4,7 @@ import { getCdnImageSrcSet, getCdnImageUrl } from '@salla.sa/twilight-theme-engi
 import { blockLinkUrl } from '../../lib/blockLink';
 
 /**
- * Device spotlight (عرض الجهاز): the Taqnia theme's own home block, declared in
+ * Device spotlight (عرض الجهاز): the Voltaro theme's own home block, declared in
  * twilight.json as `home.tech-hero` and registered in app/router.tsx.
  * Styling: app/styles/06-theme/_tech.scss.
  */
