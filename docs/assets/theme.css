@@ -1,0 +1,34 @@
+:root{--bg:#f4f6fb;--surface:#ffffff;--alt:#eef2f9;--text:#0f172a;--muted:#64748b;--line:#e2e8f0;--primary:#2563eb;--on-primary:#ffffff;--accent:#2563eb;--product-bg:#eef2f9;--footer-bg:#0f172a;--radius:12px;--radius-lg:18px;--font-head:'Cairo';--font-body:'Cairo';color-scheme:light}
+/* Taqnia: dense, practical, blue accents and spec chips */
+.announce{background:#0f172a}
+.logo{color:var(--primary);font-weight:800}
+.nav a{font-weight:700}
+.section-head h2{position:relative;padding-inline-start:14px}
+.section-head h2::before{content:'';position:absolute;inset-inline-start:0;top:6px;bottom:6px;width:4px;border-radius:4px;background:var(--accent)}
+.card__media{background:var(--product-bg)}
+.card__title{font-size:14px}
+.price strong{color:var(--text);font-size:18px}
+.badge{background:#dc2626;color:#fff;border-radius:8px}
+.cat{background:var(--surface);gap:8px;font-size:15px}
+.hero{padding:28px 0 8px}
+.hero__card{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:40px;border-radius:var(--radius-lg);border:1px solid var(--line);background:radial-gradient(70% 90% at 90% 10%,rgb(37 99 235 / .16),transparent 70%),var(--surface)}
+.hero__top{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.hero__eyebrow{color:var(--accent);font-weight:800;font-size:14px}
+.hero__badge{background:#dc2626;color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+.hero__title{font-size:clamp(28px,4vw,46px);font-weight:800;margin-bottom:12px}
+.hero__desc{color:var(--muted);margin-bottom:20px}
+.hero__specs{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hero__specs li{border:1px solid var(--line);background:var(--alt);border-radius:var(--radius);padding:10px 12px;display:flex;flex-direction:column}
+.hero__specs strong{font-size:15px}
+.hero__specs span{font-size:12px;color:var(--muted)}
+.hero__actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.hero__price strong{font-size:22px}
+.hero__price del{color:var(--muted)}
+.hero__media img{width:100%;border-radius:var(--radius)}
+@media (max-width:860px){.hero__card{grid-template-columns:1fr;padding:24px}.hero__specs{grid-template-columns:repeat(2,1fr)}}
+.footer{color:#cbd5e1;--line:#1e293b}
+.footer .logo,.footer h3{color:#fff}
+.footer ul{color:#94a3b8}
+.footer a:hover{color:#fff}
+.footer .pay span{background:#1e293b;color:#e2e8f0}
+.footer__bottom{color:#94a3b8}
