@@ -30,7 +30,7 @@ describe('paletteVars', () => {
 
   it('sets each colour on its own: a secondary background alone changes nothing else', () => {
     expect(paletteVars({ surface: '#fafafa' })).toEqual({ '--palette-surface': '250 250 250' });
-    const vars = paletteVars({ background: '#fff8f1', surface: '#ffffff', text: '#1c1917' });
+    const vars = paletteVars({ background: '#fff8f1', surface: PALETTE_DEFAULTS.surface, text: '#1c1917' });
     expect(vars['--palette-page']).toBe('255 248 241');
     expect(vars['--palette-surface']).toBeUndefined();
   });
