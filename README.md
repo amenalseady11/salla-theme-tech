@@ -14,6 +14,16 @@
 
 > العرض الحي صفحة ثابتة على GitHub Pages بمنتجات وأسعار وهمية، تعرض شكل الثيم وتجربة التصفح (البحث، التصفية، العرض السريع، المفضلة، السلة). الثيم الحقيقي يعمل داخل سلة ببيانات متجرك.
 
+### صفحات المعاينة
+
+| الصفحة | الرابط |
+|---|---|
+| الرئيسية | [index.html](https://amenalseady11.github.io/salla-theme-tech/) |
+| صفحة القسم مع التصفية | [category.html](https://amenalseady11.github.io/salla-theme-tech/category.html) |
+| صفحة المنتج | [product.html](https://amenalseady11.github.io/salla-theme-tech/product.html?id=p1) |
+| السلة وملخص الطلب | [cart.html](https://amenalseady11.github.io/salla-theme-tech/cart.html) |
+| الثيمات الخمسة | [themes.html](https://amenalseady11.github.io/salla-theme-tech/themes.html) |
+
 ## ليش هذا الثيم؟
 
 - **مصمم لمتاجر الإلكترونيات والجوالات والإكسسوارات**: خلفية رمادية فاتحة وأزرق تقني، زوايا 12 بكسل، خط ملون بجانب عناوين الأقسام، وبطاقات منتجات مكثفة.
@@ -74,6 +84,8 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 A fast, practical Salla theme for electronics and phone stores.
 
 **[Live demo](https://amenalseady11.github.io/salla-theme-tech/)** — a static GitHub Pages preview with placeholder products and prices. It shows the look and the shopping flow (search, filters, quick view, wishlist, cart). The real theme runs inside Salla with your store's data.
+
+Preview pages: [home](https://amenalseady11.github.io/salla-theme-tech/) · [category](https://amenalseady11.github.io/salla-theme-tech/category.html) · [product](https://amenalseady11.github.io/salla-theme-tech/product.html?id=p1) · [cart](https://amenalseady11.github.io/salla-theme-tech/cart.html) · [all five themes](https://amenalseady11.github.io/salla-theme-tech/themes.html)
 
 ## Highlights
 
